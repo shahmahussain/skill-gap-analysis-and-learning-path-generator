@@ -1,0 +1,35 @@
+{
+  "name": "skillpath",
+  "version": "2.0.0",
+  "description": "Skill gap analysis and personalized learning path generator",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "client": "npm start --prefix frontend",
+    "app": "concurrently -n backend,frontend -c blue,green \"npm run dev\" \"npm run client\"",
+    "dev:all": "npm run app",
+    "db:setup": "echo Run: mysql -u root -p < database/schema.sql && mysql -u root -p < database/seed.sql"
+  },
+  "keywords": [
+    "skills",
+    "learning",
+    "career"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.6",
+    "dotenv": "^16.5.0",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.14.1",
+    "socket.io": "^4.8.3"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

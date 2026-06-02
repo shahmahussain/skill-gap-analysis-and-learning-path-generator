@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Skill Gap Analysis</h2>
+
+<div class="container">
+
+  <div class="box">
+    <input id="skill" placeholder="HTML, CSS, JS">
+
+    <select id="career">
+      <option>Frontend Developer</option>
+      <option>Backend Developer</option>
+    </select>
+
+    <button onclick="getGap()">Identify Missing Skills</button>
+  </div>
+
+  <div class="box">
+    <h3>Missing Skills</h3>
+    <ul id="gapList"></ul>
+    <h3>Progress</h3>
+    <p>{progress}% completed</p>
+    <button onclick="goToLearning()">Generate Learning Path</button>
+  </div>
+
+</div>
+<div class="box">
+  <h3>Dashboard</h3>
+
+  <p>Total Skills Entered: <span id="totalSkills">0</span></p>
+  <p>Missing Skills: <span id="missingCount">0</span></p>
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
